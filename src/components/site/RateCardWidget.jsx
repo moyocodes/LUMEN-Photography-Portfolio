@@ -2,9 +2,9 @@ import { useEffect, useRef, useState } from "react"
 import { buildWhatsAppLink } from "@/lib/whatsapp"
 
 const RATES = [
-  { name: "4 Edited Pictures", price: "₦70,000" },
-  { name: "8 Edited Pictures (2 Looks)", price: "₦120,000" },
-  { name: "Reels", price: "₦40,000" },
+  { name: "4 Edited Pictures", price: "₦80,000" },
+  { name: "8 Edited Pictures (2 Looks)", price: "₦140,000" },
+  { name: "Reels", price: "₦50,000" },
 ]
 
 export function RateCardWidget() {

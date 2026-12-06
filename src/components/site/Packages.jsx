@@ -3,26 +3,26 @@ import { buildWhatsAppLink } from "@/lib/whatsapp"
 const PACKAGES = [
   {
     name: "Portraits",
-    price: "₦70,000",
+    price: "₦80,000",
     sub: "4 edited pictures",
     features: ["4 final edited images", "1 outfit", "Online delivery"],
-    message: "Hi TTMP! I'd like to book the 4 Edited Pictures package (₦70,000).",
+    message: "Hi TTMP! I'd like to book the 4 Edited Pictures package (₦80,000).",
   },
   {
     name: "Signature ✦",
-    price: "₦120,000",
+    price: "₦140,000",
     sub: "8 edited pictures · 2 looks",
     features: ["8 final edited images", "Up to 2 outfits", "Online delivery"],
     feat: true,
     message:
-      "Hi TTMP! I'd like to book the 8 Edited Pictures (2 Looks) package (₦120,000).",
+      "Hi TTMP! I'd like to book the 8 Edited Pictures (2 Looks) package (₦140,000).",
   },
   {
     name: "Reels",
-    price: "₦40,000",
+    price: "₦50,000",
     sub: "Edited reel video",
     features: ["Reel-ready video", "Shot on location", "Online delivery"],
-    message: "Hi TTMP! I'd like to book the Reels package (₦40,000).",
+    message: "Hi TTMP! I'd like to book the Reels package (₦50,000).",
   },
 ]
 

@@ -67,7 +67,7 @@ export function PolicyFaq() {
               Thank you, beautiful people.
             </p>
             <p className="mt-[1.4rem] text-center text-[0.62rem] tracking-[0.2em] uppercase opacity-[0.45]">
-              @ttakesmypictures
+              @ttakesmypicturess
             </p>
           </div>
         </div>

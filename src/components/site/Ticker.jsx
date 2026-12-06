@@ -4,7 +4,7 @@ const ITEMS = [
   "Editorial Style",
   "Mobile Photographer",
   "Available to Travel",
-  "@ttakesmypictures",
+  "@ttakesmypicturess",
 ]
 
 export function Ticker() {

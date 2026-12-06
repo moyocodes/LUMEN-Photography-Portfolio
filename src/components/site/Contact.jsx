@@ -49,13 +49,13 @@ export function Contact() {
           </p>
           <div>
             <a
-              href="https://instagram.com/ttakesmypictures"
+              href="https://instagram.com/ttakesmypicturess"
               target="_blank"
               rel="noopener noreferrer"
               data-cursor-hover
               className="mb-[0.35rem] block text-[0.78rem] text-bone/32 no-underline transition-colors duration-200 hover:text-rose"
             >
-              @ttakesmypictures
+              @ttakesmypicturess
             </a>
           </div>
         </div>
@@ -109,7 +109,7 @@ export function Contact() {
         <p className="text-[0.58rem] text-bone/16">© 2026 TTMP Photography. All rights reserved.</p>
         <div className="flex gap-[1.4rem]">
           <a
-            href="https://instagram.com/ttakesmypictures"
+            href="https://instagram.com/ttakesmypicturess"
             target="_blank"
             rel="noopener noreferrer"
             data-cursor-hover

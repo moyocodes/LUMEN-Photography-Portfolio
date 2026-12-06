@@ -1,6 +1,6 @@
 # TTMP Photography
 
-Portfolio and booking site for **TTMP (@ttakesmypictures)**, a mobile
+Portfolio and booking site for **TTMP (@ttakesmypicturess)**, a mobile
 portrait and reel photographer based in Nigeria who is available to travel.
 Live at **[ttmp.vercel.app](https://ttmp.vercel.app)**.
 
